@@ -11,4 +11,6 @@
 - <blue>Fixed</blue> <gray>AC fly detections on Auto Level Second Sea</gray>
 - <yellow>Optimized</yellow> <gray>Teleports</gray>
 
+<gray>please donate 1usd for luraph, i dont want to keep using wearedevs, thanks.</gray>
+
 <purple>Join our Discord: https://discord.gg/EWHrBYJF88</purple>
