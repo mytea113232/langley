@@ -1,4 +1,4 @@
-# 1.0.0 - 27 / 12 / 2026 22:25pm CST
+# 1.0.1 - 29 / 12 / 2026 12:20am CST
 
 - <green>Added</green> <gray>Level farm v2</gray>
 - <green>Added</green> <gray>Custom weapon input for farms (farm settings box)</gray>
